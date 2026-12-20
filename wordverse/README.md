@@ -1,15 +1,20 @@
 # WORDVERSE — Year 5 English
-Full vocabulary migration, Phase 04, 2026-12-20.
+Phase 05 — five play modes, 2026-12-20.
 
-Play at https://darkgeneration77-spec.github.io/std5engvocab/wordverse/
+Play: https://darkgeneration77-spec.github.io/std5engvocab/wordverse/
 
-- 367 vocabulary entries, Starter and Units 1–8, 361 distinct word/audio paths. Each unit is divided into short playable routes. Duplicate words in different units use separate entry IDs.
-- 180 legacy definitions retained; 187 missing definitions filled with newly written simple English explanations; vocabulary.json records definition provenance. Original DOCX and official DSKP/textbook curriculum reconciliation remain pending.
-- Phaser runner: three lanes, double jump, slide, obstacles and gaps, shield, magnet, dash, three route environments. Meaning/word, listening/meaning and picture gates. All entries are available, with picture gates for the 12 illustrated words.
-- Food Kingdom bonus kitchen: six selected food words, read and listen to orders, select food, stop the preparation meter, serve. Food prep timing does not affect English accuracy.
-- Recorded MP3 playback uses existing /audio/ assets; the original twelve MP3s are also embedded in the build. No browser text-to-speech. Audio playback can fall back to a written cue on failure. 361 paths are mapped; every recording has not been individually auditioned.
-- Learning records are local to the browser; separate independent/assisted accuracy, 80% practice target, review journal, JSON export. No accounts or student personal information required.
-- Phaser 3.90.0 MIT license is included in PHASER-LICENSE.md.
-- All 367 entries were counted in the actual route UI. Nine unit tests passed. Desktop browser complete six-gate route and all three café orders passed; on-device performance and full curriculum QA remain follow-up work.
+## Worlds and gameplay
+- Starter Free Time: Sky Run, a three-lane runner with double jump, slide, hazards, crystals and three power-ups.
+- Unit 1 Towns and Cities, Unit 2 Days, Unit 3 Wild Life, and Unit 8 Going Away: Crystal Courier. Navigate a themed grid, avoid roadblocks, collect crystals, choose a destination, and deliver at the station. Normal mode uses movement controls; learning assist can follow a planned route.
+- Unit 4 Learning World, Unit 5 Food and Health, and Unit 7 Growing Up: Word Forge, building words or phrases from shuffled letters with keyboard and touch support. Meaning clues, recorded pronunciation, undo, hint, and separate spelling evidence.
+- Unit 6 Sport: Goal Arena, select a target, aim, time the power marker and kick a ball. Motor timing misses do not consume a vocabulary attempt.
+- Unit 5 includes its six-food kitchen bonus game with three orders. Every world also has the original Sky Run route as an alternative.
+- Nine worlds, 65 route groups, 367 vocabulary entries. No new vocabulary entries or changes to the Phase 04 vocabulary data. Mission completion and per-word learning evidence are saved locally; each play mode has its own route progress. 80% independent practice target, not official mastery certification.
 
-The existing root vocabulary application is not replaced by this subdirectory.
+## Vocabulary and MP3
+361 distinct MP3 paths, all matched to existing repository audio filenames in Phase 04, with no missing or unused paths. Pronunciation uses recorded files, not device text-to-speech. Existing 180 definitions and 187 supplemental English definitions remain in vocabulary.json. Original DOCX and official DSKP/textbook reconciliation, plus human pronunciation review, are still pending.
+
+## Testing
+Twelve automated rules passed. The live Chromium desktop test confirmed all 367 entries in route lists, completed a full courier, forge and arena route, opened the runner alternative, and completed all three cafe orders. The normal-mode arena timing miss check recorded no vocabulary progress or attempt. Touch-enabled 393px viewport passed in all three new modes. Not every route, browser or physical device has been individually tested.
+
+Phaser 3.90.0 MIT license is included. The root vocabulary site remains unchanged. The assets directory contains the compiled playable build.
